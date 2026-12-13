@@ -1,18 +1,18 @@
 #
 # Conditional build:
 %bcond_with	tests		# build with tests
-%define		kdeappsver	26.08.3
+%define		kdeappsver	26.12.0
 %define		kframever	5.94.0
 %define		qtver		5.15.2
 %define		kaname		kbruch
 Summary:	Kbruch
 Name:		ka6-%{kaname}
-Version:	26.08.3
+Version:	26.12.0
 Release:	1
 License:	GPL v2+/LGPL v2.1+
 Group:		X11/Applications/Games
 Source0:	https://download.kde.org/stable/release-service/%{kdeappsver}/src/%{kaname}-%{version}.tar.xz
-# Source0-md5:	0e0843b7731dc10a6dbd69b2172a376f
+# Source0-md5:	66da52080570fad43def87102bf2dd32
 URL:		http://www.kde.org/
 BuildRequires:	Qt6Core-devel >= %{qtver}
 BuildRequires:	Qt6Gui-devel >= 5.11.1
@@ -110,18 +110,19 @@ rm -rf $RPM_BUILD_ROOT
 %{_iconsdir}/hicolor/128x128/apps/kbruch.png
 %{_iconsdir}/hicolor/scalable/apps/kbruch.svgz
 %{_datadir}/kbruch
-%lang(ca) %{_mandir}/ca/man1/kbruch.1*
-%lang(de) %{_mandir}/de/man1/kbruch.1*
-%lang(es) %{_mandir}/es/man1/kbruch.1*
-%lang(et) %{_mandir}/et/man1/kbruch.1*
-%lang(it) %{_mandir}/it/man1/kbruch.1*
+%{_mandir}/ar/man1/kbruch.1*
+%{_mandir}/ca/man1/kbruch.1*
+%{_mandir}/de/man1/kbruch.1*
+%{_mandir}/es/man1/kbruch.1*
+%{_mandir}/et/man1/kbruch.1*
+%{_mandir}/it/man1/kbruch.1*
 %{_mandir}/man1/kbruch.1*
-%lang(nl) %{_mandir}/nl/man1/kbruch.1*
-%lang(pt) %{_mandir}/pt/man1/kbruch.1*
-%lang(pt_BR) %{_mandir}/pt_BR/man1/kbruch.1*
-%lang(ru) %{_mandir}/ru/man1/kbruch.1*
-%lang(sv) %{_mandir}/sv/man1/kbruch.1*
-%lang(uk) %{_mandir}/uk/man1/kbruch.1*
+%{_mandir}/nl/man1/kbruch.1*
+%{_mandir}/pt/man1/kbruch.1*
+%{_mandir}/pt_BR/man1/kbruch.1*
+%{_mandir}/ru/man1/kbruch.1*
+%{_mandir}/sv/man1/kbruch.1*
+%{_mandir}/uk/man1/kbruch.1*
 %{_datadir}/metainfo/org.kde.kbruch.appdata.xml
-%lang(fr) %{_mandir}/fr/man1/kbruch.1*
-%lang(sl) %{_mandir}/sl/man1/kbruch.1*
+%{_mandir}/fr/man1/kbruch.1*
+%{_mandir}/sl/man1/kbruch.1*
